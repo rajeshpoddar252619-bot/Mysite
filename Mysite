@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rei – My Digital Space</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+        .console-text {
+            border-right: 2px solid #38bdf8;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(56, 189, 248, 0.3);
+        }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <span class="text-sky-400 font-bold text-xl">Rei</span>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#about" class="text-slate-300 hover:text-sky-400 px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
+                        <a href="#projects" class="text-slate-300 hover:text-sky-400 px-3 py-2 rounded-md text-sm font-medium transition-colors">Projects</a>
+                        <a href="#zero-nation" class="text-slate-300 hover:text-sky-400 px-3 py-2 rounded-md text-sm font-medium transition-colors">Zero Nation</a>
+                        <a href="#journal" class="text-slate-300 hover:text-sky-400 px-3 py-2 rounded-md text-sm font-medium transition-colors">Journal</a>
+                        <a href="#contact" class="text-slate-300 hover:text-sky-400 px-3 py-2 rounded-md text-sm font-medium transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="mobile-menu-button p-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-700 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu hidden md:hidden fixed inset-0 z-40 bg-slate-900/95 backdrop-blur-lg pt-20">
+        <div class="px-4 py-2 space-y-1">
+            <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-sky-400 hover:bg-slate-800">About</a>
+            <a href="#projects" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-sky-400 hover:bg-slate-800">Projects</a>
+            <a href="#zero-nation" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-sky-400 hover:bg-slate-800">Zero Nation</a>
+            <a href="#journal" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-sky-400 hover:bg-slate-800">Journal</a>
+            <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-sky-400 hover:bg-slate-800">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto min-h-screen flex items-center">
+        <div class="w-full" data-aos="fade-up">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-6">
+                <span class="text-sky-400">Hello, I am Rei</span>
+            </h1>
+            <div class="text-2xl sm:text-3xl md:text-4xl mb-8">
+                <span id="typed" class="console-text"></span>
+            </div>
+            <p class="text-lg text-slate-400 max-w-2xl mb-10">
+                Welcome to my digital world where I explore, create, and share my journey through technology, art, and storytelling.
+            </p>
+            <div class="flex space-x-4">
+                <a href="#about" class="px-6 py-3 bg-sky-600 hover:bg-sky-700 rounded-md text-white font-medium transition-colors">
+                    Explore More
+                </a>
+                <a href="#contact" class="px-6 py-3 border border-sky-400 text-sky-400 hover:bg-slate-800 rounded-md font-medium transition-colors">
+                    Contact Me
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-sky-400">Who is Rei?</h2>
+            <div class="w-20 h-1 bg-sky-500 mx-auto"></div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <p class="text-lg text-slate-300 mb-6">
+                    I'm Rei, a student from India who loves science, math, technology, art, and literature. I enjoy building — from coding games and websites to creating stories, drawings, and even a digital nation.
+                </p>
+                <p class="text-lg text-slate-300 mb-6">
+                    I don't have a fixed goal right now. I'm still exploring, learning, and experimenting with different fields and ideas.
+                </p>
+                <div class="flex space-x-4">
+                    <div class="bg-slate-800 p-4 rounded-lg">
+                        <i data-feather="code" class="text-sky-400 w-6 h-6 mb-2"></i>
+                        <h3 class="font-medium">Coding</h3>
+                    </div>
+                    <div class="bg-slate-800 p-4 rounded-lg">
+                        <i data-feather="pen-tool" class="text-sky-400 w-6 h-6 mb-2"></i>
+                        <h3 class="font-medium">Art</h3>
+                    </div>
+                    <div class="bg-slate-800 p-4 rounded-lg">
+                        <i data-feather="book" class="text-sky-400 w-6 h-6 mb-2"></i>
+                        <h3 class="font-medium">Writing</h3>
+                    </div>
+                    <div class="bg-slate-800 p-4 rounded-lg">
+                        <i data-feather="globe" class="text-sky-400 w-6 h-6 mb-2"></i>
+                        <h3 class="font-medium">Worldbuilding</h3>
+                    </div>
+                </div>
+            </div>
+            <div data-aos="fade-left">
+                <div class="bg-slate-800 p-8 rounded-xl">
+                    <h3 class="text-xl font-bold mb-6 text-sky-400">My Journey</h3>
+                    <div class="space-y-8">
+                        <div class="flex">
+                            <div class="flex flex-col items-center mr-4">
+                                <div class="w-4 h-4 bg-sky-500 rounded-full mt-1"></div>
+                                <div class="w-px h-full bg-slate-600"></div>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Early Creativity</h4>
+                                <p class="text-sm text-slate-400">Started with drawings and short stories</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex flex-col items-center mr-4">
+                                <div class="w-4 h-4 bg-sky-500 rounded-full mt-1"></div>
+                                <div class="w-px h-full bg-slate-600"></div>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Discovered Coding</h4>
+                                <p class="text-sm text-slate-400">Built first websites and games</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex flex-col items-center mr-4">
+                                <div class="w-4 h-4 bg-sky-500 rounded-full mt-1"></div>
+                                <div class="w-px h-full bg-slate-600"></div>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Created Zero Nation</h4>
+                                <p class="text-sm text-slate-400">Digital nation project began</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex flex-col items-center mr-4">
+                                <div class="w-4 h-4 bg-sky-500 rounded-full mt-1"></div>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Virelan 3.0</h4>
+                                <p class="text-sm text-slate-400">Constructed language development</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto bg-slate-900/50 rounded-xl">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-sky-400">My Projects</h2>
+            <div class="w-20 h-1 bg-sky-500 mx-auto"></div>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Project 1 -->
+            <div class="project-card bg-slate-800 rounded-xl p-6 transition-all duration-300 hover:border-sky-500 border border-slate-700" data-aos="zoom-in">
+                <div class="flex items-center mb-4">
+                    <div class="bg-sky-900/50 p-3 rounded-lg mr-4">
+                        <i data-feather="code" class="text-sky-400 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold">Snake Game 🐍</h3>
+                </div>
+                <p class="text-slate-400 mb-4">Classic snake game built with JavaScript. Simple, addictive gameplay with score tracking.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">JavaScript</span>
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">HTML5</span>
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">CSS</span>
+                </div>
+                <div class="flex space-x-3">
+                    <a href="#" class="text-sky-400 hover:text-sky-300 flex items-center text-sm">
+                        <i data-feather="external-link" class="w-4 h-4 mr-1"></i> Demo
+                    </a>
+                    <a href="#" class="text-sky-400 hover:text-sky-300 flex items-center text-sm">
+                        <i data-feather="github" class="w-4 h-4 mr-1"></i> Code
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card bg-slate-800 rounded-xl p-6 transition-all duration-300 hover:border-sky-500 border border-slate-700" data-aos="zoom-in" data-aos-delay="100">
+                <div class="flex items-center mb-4">
+                    <div class="bg-sky-900/50 p-3 rounded-lg mr-4">
+                        <i data-feather="globe" class="text-sky-400 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold">Pointsworld 🎭</h3>
+                </div>
+                <p class="text-slate-400 mb-4">Interactive prank website that plays with user expectations and creates amusing scenarios.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">JavaScript</span>
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">CSS</span>
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">HTML5</span>
+                </div>
+                <div class="flex space-x-3">
+                    <a href="#" class="text-sky-400 hover:text-sky-300 flex items-center text-sm">
+                        <i data-feather="external-link" class="w-4 h-4 mr-1"></i> Visit
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card bg-slate-800 rounded-xl p-6 transition-all duration-300 hover:border-sky-500 border border-slate-700" data-aos="zoom-in" data-aos-delay="200">
+                <div class="flex items-center mb-4">
+                    <div class="bg-sky-900/50 p-3 rounded-lg mr-4">
+                        <i data-feather="flag" class="text-sky-400 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold">Zero Nation 🌍</h3>
+                </div>
+                <p class="text-slate-400 mb-4">A digital nation project with its own culture, language, and community of citizens.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">Community</span>
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">Worldbuilding</span>
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">Culture</span>
+                </div>
+                <div class="flex space-x-3">
+                    <a href="#zero-nation" class="text-sky-400 hover:text-sky-300 flex items-center text-sm">
+                        <i data-feather="arrow-right" class="w-4 h-4 mr-1"></i> Learn More
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card bg-slate-800 rounded-xl p-6 transition-all duration-300 hover:border-sky-500 border border-slate-700" data-aos="zoom-in">
+                <div class="flex items-center mb-4">
+                    <div class="bg-sky-900/50 p-3 rounded-lg mr-4">
+                        <i data-feather="book" class="text-sky-400 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold">Virelan 3.0 🌐</h3>
+                </div>
+                <p class="text-slate-400 mb-4">A constructed language with its own grammar, vocabulary, and writing system.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">Linguistics</span>
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">Conlang</span>
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">Writing</span>
+                </div>
+                <div class="flex space-x-3">
+                    <a href="#" class="text-sky-400 hover:text-sky-300 flex items-center text-sm">
+                        <i data-feather="book-open" class="w-4 h-4 mr-1"></i> Documentation
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card bg-slate-800 rounded-xl p-6 transition-all duration-300 hover:border-sky-500 border border-slate-700" data-aos="zoom-in" data-aos-delay="100">
+                <div class="flex items-center mb-4">
+                    <div class="bg-sky-900/50 p-3 rounded-lg mr-4">
+                        <i data-feather="image" class="text-sky-400 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold">Art Gallery 🎨</h3>
+                </div>
+                <p class="text-slate-400 mb-4">Collection of my digital and traditional artwork spanning different styles and themes.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">Digital Art</span>
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">Illustration</span>
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">Design</span>
+                </div>
+                <div class="flex space-x-3">
+                    <a href="#" class="text-sky-400 hover:text-sky-300 flex items-center text-sm">
+                        <i data-feather="external-link" class="w-4 h-4 mr-1"></i> View Gallery
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="project-card bg-slate-800 rounded-xl p-6 transition-all duration-300 hover:border-sky-500 border border-slate-700" data-aos="zoom-in" data-aos-delay="200">
+                <div class="flex items-center mb-4">
+                    <div class="bg-sky-900/50 p-3 rounded-lg mr-4">
+                        <i data-feather="edit-3" class="text-sky-400 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold">Stories ✍️</h3>
+                </div>
+                <p class="text-slate-400 mb-4">Collection of short stories, flash fiction, and experimental writing pieces.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">Fiction</span>
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">Creative Writing</span>
+                    <span class="text-xs px-2 py-1 bg-slate-700 rounded-full">Narrative</span>
+                </div>
+                <div class="flex space-x-3">
+                    <a href="#" class="text-sky-400 hover:text-sky-300 flex items-center text-sm">
+                        <i data-feather="book-open" class="w-4 h-4 mr-1"></i> Read
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Zero Nation Section -->
+    <section id="zero-nation" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-sky-400">Zero Nation</h2>
+            <div class="w-20 h-1 bg-sky-500 mx-auto"></div>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-12 mb-20">
+            <div data-aos="fade-right">
+                <h3 class="text-2xl font-bold mb-6 text-sky-400">What is Zero Nation?</h3>
+                <p class="text-slate-300 mb-6">
+                    Zero Nation is a digital micronation project that exists primarily online. It's a creative experiment in community building, digital culture, and governance.
+                </p>
+                <p class="text-slate-300 mb-6">
+                    Citizens of Zero Nation participate in cultural development, language creation, and collaborative worldbuilding projects.
+                </p>
+                <div class="bg-slate-800 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <i data-feather="users" class="text-sky-400 w-6 h-6 mr-3"></i>
+                        <h4 class="font-bold">Current Citizens: <span id="citizen-counter" class="text-sky-400">127</span></h4>
+                    </div>
+                    <div class="flex items-center">
+                        <i data-feather="calendar" class="text-sky-400 w-6 h-6 mr-3"></i>
+                        <h4 class="font-bold">Founded: <span class="text-slate-400">March 2022</span></h4>
+                    </div>
+                </div>
+            </div>
+            <div data-aos="fade-left">
+                <div class="bg-slate-800 p-6 rounded-xl h-full">
+                    <h3 class="text-2xl font-bold mb-6 text-sky-400">Our Digital Culture</h3>
+                    <div class="mb-6">
+                        <h4 class="font-bold mb-2">Flag</h4>
+                        <div class="w-full h-32 bg-gradient-to-r from-sky-900 to-slate-900 rounded flex items-center justify-center border border-slate-700">
+                            <div class="w-16 h-16 rounded-full bg-sky-500/20 border-2 border-sky-400 flex items-center justify-center">
+                                <span class="text-sky-400 font-bold">0</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2">Virelan Language Sample</h4>
+                        <div class="bg-slate-900 p-4 rounded border border-slate-700">
+                            <p class="text-slate-400 italic">"Virel an'zeri talem"</p>
+                            <p class="text-sm text-slate-500">("The future is unwritten" in Virelan)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-3xl mx-auto" data-aos="fade-up">
+            <h3 class="text-2xl font-bold mb-6 text-center text-sky-400">Become a Citizen</h3>
+            <form class="bg-slate-800 p-8 rounded-xl">
+                <div class="mb-6">
+                    <label for="name" class="block text-sm font-medium mb-2 text-slate-300">Full Name</label>
+                    <input type="text" id="name" class="w-full px-4 py-3 bg-slate-900 border border-slate-700 rounded-lg text-slate-300 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                </div>
+                <div class="mb-6">
+                    <label for="email" class="block text-sm font-medium mb-2 text-slate-300">Email</label>
+                    <input type="email" id="email" class="w-full px-4 py-3 bg-slate-900 border border-slate-700 rounded-lg text-slate-300 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                </div>
+                <div class="mb-6">
+                    <label for="reason" class="block text-sm font-medium mb-2 text-slate-300">Why do you want to join Zero Nation?</label>
+                    <textarea id="reason" rows="4" class="w-full px-4 py-3 bg-slate-900 border border-slate-700 rounded-lg text-slate-300 focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+                </div>
+                <button type="submit" class="w-full py-3 px-6 bg-sky-600 hover:bg-sky-700 rounded-md text-white font-medium transition-colors">
+                    Submit Application
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Journal Section -->
+    <section id="journal" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto bg-slate-900/50 rounded-xl">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-sky-400">Journal</h2>
+            <div class="w-20 h-1 bg-sky-500 mx-auto"></div>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Blog Post 1 -->
+            <div class="bg-slate-800 rounded-xl overflow-hidden border border-slate-700 hover:border-sky-500 transition-colors" data-aos="fade-up">
+                <div class="h-48 bg-slate-700 flex items-center justify-center">
+                    <i data-feather="book-open" class="text-sky-400 w-12 h-12"></i>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xs px-2 py-1 bg-slate-700 rounded-full text-sky-400">Reflection</span>
+                        <span class="text-xs text-slate-500">May 15, 2023</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Learning to Code Through Projects</h3>
+                    <p class="text-slate-400 mb-4">How building small projects helped me understand programming concepts better than any tutorial could.</p>
+                    <a href="#" class="text-sky-400 hover:text-sky-300 flex items-center text-sm">
+                        Read More <i data-feather="arrow-right" class="w-4 h-4 ml-1"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Blog Post 2 -->
+            <div class="bg-slate-800 rounded-xl overflow-hidden border border-slate-700 hover:border-sky-500 transition-colors" data-aos="fade-up" data-aos-delay="100">
+                <div class="h-48 bg-slate-700 flex items-center justify-center">
+                    <i data-feather="tv" class="text-sky-400 w-12 h-12"></i>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xs px-2 py-1 bg-slate-700 rounded-full text-sky-400">Review</span>
+                        <span class="text-xs text-slate-500">April 2, 2023</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Steins;Gate and Time Travel Paradoxes</h3>
+                    <p class="text-slate-400 mb-4">Exploring the fascinating time travel mechanics in one of my favorite anime series and how it compares to real theoretical physics.</p>
+                    <a href="#" class="text-sky-400 hover:text-sky-300 flex items-center text-sm">
+                        Read More <i data-feather="arrow-right" class="w-4 h-4 ml-1"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Blog Post 3 -->
+            <div class="bg-slate-800 rounded-xl overflow-hidden border border-slate-700 hover:border-sky-500 transition-colors" data-aos="fade-up" data-aos-delay="200">
+                <div class="h-48 bg-slate-700 flex items-center justify-center">
+                    <i data-feather="moon" class="text-sky-400 w-12 h-12"></i>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xs px-2 py-1 bg-slate-700 rounded-full text-sky-400">Fiction</span>
+                        <span class="text-xs text-slate-500">February 28, 2023</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">The Last Transmission</h3>
+                    <p class="text-slate-400 mb-4">A short story about a lone astronaut receiving mysterious messages from an abandoned space station.</p>
+                    <a href="#" class="text-sky-400 hover:text-sky-300 flex items-center text-sm">
+                        Read More <i data-feather="arrow-right" class="w-4 h-4 ml-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-12">
+            <a href="#" class="inline-flex items-center px-6 py-3 border border-sky-400 text-sky-400 hover:bg-slate-800 rounded-md font-medium transition-colors">
+                View All Posts <i data-feather="arrow-right" class="w-5 h-5 ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-sky-400">Get In Touch</h2>
+            <div class="w-20 h-1 bg-sky-500 mx-auto"></div>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-12">
+            <div data-aos="fade-right">
+                <h3 class="text-2xl font-bold mb-6 text-sky-400">Send Me a Message</h3>
+                <form class="space-y-6">
+                    <div>
+                        <label for="contact-name" class="block text-sm font-medium mb-2 text-slate-300">Your Name</label>
+                        <input type="text" id="contact-name" class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg text-slate-300 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                    </div>
+                    <div>
+                        <label for="contact-email" class="block text-sm font-medium mb-2 text-slate-300">Email Address</label>
+                        <input type="email" id="contact-email" class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg text-slate-300 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                    </div>
+                    <div>
+                        <label for="contact-message" class="block text-sm font-medium mb-2 text-slate-300">Message</label>
+                        <textarea id="contact-message" rows="5" class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg text-slate-300 focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-3 px-6 bg-sky-600 hover:bg-sky-700 rounded-md text-white font-medium transition-colors">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+            <div data-aos="fade-left">
+                <h3 class="text-2xl font-bold mb-6 text-sky-400">Connect With Me</h3>
+                <div class="bg-slate-800 p-8 rounded-xl">
+                    <div class="mb-8">
+                        <h4 class="font-bold mb-4">Newsletter</h4>
+                        <p class="text-slate-400 mb-4">Subscribe to get updates on my latest projects and writings.</p>
+                        <div class="flex">
+                            <input type="email" placeholder="Your email" class="flex-grow px-4 py-3 bg-slate-900 border border-slate-700 rounded-l-lg text-slate-300 focus:outline-none">
+                            <button class="px-4 py-3 bg-sky-600 hover:bg-sky-700 rounded-r-lg text-white">
+                                <i data-feather="send" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-4">Social Links</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-12 h-12 bg-slate-900 rounded-full flex items-center justify-center hover:bg-sky-900/50 transition-colors">
+                                <i data-feather="github" class="text-sky-400 w-6 h-6"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-slate-900 rounded-full flex items-center justify-center hover:bg-sky-900/50 transition-colors">
+                                <i data-feather="twitter" class="text-sky-400 w-6 h-6"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-slate-900 rounded-full flex items-center justify-center hover:bg-sky-900/50 transition-colors">
+                                <i data-feather="instagram" class="text-sky-400 w-6 h-6"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-slate-900 rounded-full flex items-center justify-center hover:bg-sky-900/50 transition-colors">
+                                <i data-feather="discord" class="text-sky-400 w-6 h-6"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-800">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0">
+                <span class="text-sky-400 font-bold text-xl">Rei</span>
+                <p class="text-slate-500 mt-2">My Digital Space © 2023</p>
+            </div>
+            <div class="flex space-x-6">
+                <a href="#about" class="text-slate-400 hover:text-sky-400">About</a>
+                <a href="#projects" class="text-slate-400 hover:text-sky-400">Projects</a>
+                <a href="#zero-nation" class="text-slate-400 hover:text-sky-400">Zero Nation</a>
+                <a href="#journal" class="text-slate-400 hover:text-sky-400">Journal</a>
+                <a href="#contact" class="text-slate-400 hover:text-sky-400">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize AOS animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Initialize feather icons
+        feather.replace();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('.mobile-menu-button');
+        const mobileMenu = document.querySelector('.mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Typed.js initialization
+        document.addEventListener('DOMContentLoaded', function() {
+            var typed = new Typed('#typed', {
+                strings: ["Student • Creator • Explorer", "Web Developer", "Digital Artist", "Language Creator", "Storyteller"],
+                typeSpeed: 50,
+                backSpeed: 30,
+                loop: true,
+                showCursor: true,
+                cursorChar: '|',
+                smartBackspace: true
+            });
+        });
+
+        // Citizen counter animation
+        function animateCounter(target, start, end, duration) {
+            let startTimestamp = null;
+            const step = (timestamp) => {
+                if (!startTimestamp) startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                target.innerHTML = Math.floor(progress * (end - start) + start);
+                if (progress < 1) {
+                    window.requestAnimationFrame(step);
+                }
+            };
+            window.requestAnimationFrame(step);
+        }
+
+        // Animate when Zero Nation section is in view
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counter = document.getElementById('citizen-counter');
+                    animateCounter(counter, 0, 127, 2000);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {threshold: 0.5});
+
+        const zeroNationSection = document.getElementById('zero-nation');
+        if (zeroNationSection) {
+            observer.observe(zeroNationSection);
+        }
+
+        // Console easter egg
+        console.log('%cHello explorer! 👋', 'color: #38bdf8; font-size: 16px;');
+        console.log('%cType "help" in the console for a secret message!', 'color: #64748b; font-size: 14px;');
+
+        window.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' && e.target === document.body) {
+                const input = prompt('Console command:');
+                if (input && input.toLowerCase() === 'help') {
+                    console.log('%c✨ Secret Message: The future is what we make of it. Keep creating! - Rei', 'color: #38bdf8; font-size: 14px;');
+                }
+            }
+        });
+    </script>
+</body>
+</html>
